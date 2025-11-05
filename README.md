@@ -1,2 +1,2 @@
 # Dream-Hotel
-This is a Dream Hotel Project created using Canva
+This is a Dream Hotel design project created using Canva
